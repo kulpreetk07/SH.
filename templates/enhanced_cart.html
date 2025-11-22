@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head><title>Your Cart</title></head>
+  <body>
+    <h1>Your Cart</h1>
+    {% if items %}
+      <ul>
+      {% for it in items %}
+        <li>{{ it.title }} — {{ it.qty }} × ${{ '%.2f' % it.price }} = ${{ '%.2f' % it.subtotal }}</li>
+      {% endfor %}
+      </ul>
+      <p>Total: ${{ '%.2f' % total }}</p>
+      <a href="/enhanced/checkout">Proceed to Checkout</a>
+    {% else %}
+      <p>Your cart is empty.</p>
+      <a href="/enhanced">Continue shopping</a>
+    {% endif %}
+  </body>
+</html>

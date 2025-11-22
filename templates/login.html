@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ONKZ Marketplace – Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #f2f5f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-card {
+            width: 350px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .login-card h2 {
+            margin-bottom: 10px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .login-card h3 {
+            margin-bottom: 20px;
+            color: #555;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .login-card input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+            transition: 0.2s;
+        }
+
+        .login-card input:focus {
+            border-color: #4A90E2;
+            box-shadow: 0 0 6px rgba(74,144,226,0.3);
+        }
+
+        .login-card button {
+            width: 100%;
+            padding: 12px;
+            background: #4A90E2;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 10px;
+            transition: 0.2s;
+        }
+
+        .login-card button:hover {
+            background: #3a7ac4;
+        }
+
+        #result {
+            margin-top: 15px;
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>ONKZ Marketplace</h2>
+        <h3>Login to Continue</h3>
+
+        <form id="loginForm">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+          <p class="no-account">
+    Don't have an account? 
+    <a href="/register">Create one</a>
+</p>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/auth_crypto.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+
+</body>
+</html>

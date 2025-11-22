@@ -1,0 +1,8 @@
+flask
+requests
+flask-sqlalchemy
+sqlalchemy
+qrcode[pil]
+cryptography
+flask_cors
+python-dotenv

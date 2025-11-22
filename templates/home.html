@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SH. — Your Marketplace Starts Here</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts (same as your main app) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+    <!--            MUST READ FIRST
+        Friend remove this line after u understand, you can see the line above for adding the file
+        You can't use normal filenames like href="home.css", in flask you must use url_for() method, put css or js code in the directory
+        static/css or static/js and set filename to be filename='css/home.css' or filename='js/script.js'
+        ALSO PUTTING THOSE THINGS these BRACES are Must required for flask to detect the code.
+        You can use same for any file!
+    -->
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="home-header">
+        <a href="/" class="logo-sh">SH.</a>
+    </header>
+
+    <!-- Main Home Section -->
+    <main class="home-wrapper">
+
+        <section class="home-card fade-in">
+            <h1 class="title">Discover. Trade. Thrive.</h1>
+            <p class="subtitle">
+                Where pre-owned meets purpose — buy and sell with confidence.
+            </p>
+
+            <div class="actions slide-up">
+                <button class="btn login" onclick="location.href='/login'">Login</button>
+                <button class="btn register" onclick="location.href='/register'">Register</button>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
